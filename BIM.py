@@ -1,0 +1,8 @@
+n = input("请输入您的名字：")
+print(f"你好 {n}!")
+h = input("你的身高是多少米？")
+h = float(h)
+t = input("你的体重是多少公斤？")
+t = float(t)
+BMI = t / (h**2)
+print(f"你的BMI指数是：{BMI:.2f}")

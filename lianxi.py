@@ -1,0 +1,8 @@
+int("25")
+print(int("25"))
+float("3.14")
+print(3.14)
+str(25)
+print(25)
+n = input("输入数字：")
+print(int(n)+1)
